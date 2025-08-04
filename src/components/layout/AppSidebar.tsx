@@ -16,8 +16,8 @@ import {
 
 const adminItems = [
   { title: "Dashboard", url: "/admin", icon: Home },
-  { title: "Honey Products", url: "/admin/honey", icon: Package },
-  { title: "Blog", url: "/admin/blog", icon: FileText },
+  { title: "Honey Products", url: "/admin/products", icon: Package },
+  { title: "Blog", url: "/admin/blogs", icon: FileText },
 ]
 
 export function AppSidebar() {

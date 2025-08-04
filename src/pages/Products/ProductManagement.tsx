@@ -45,7 +45,7 @@ const sampleProducts: HoneyProduct[] = [
   }
 ]
 
-export default function HoneyProducts() {
+export default function ProductManagement() {
   const [products] = useState<HoneyProduct[]>(sampleProducts)
   const [searchTerm, setSearchTerm] = useState("")
 
