@@ -1,4 +1,4 @@
-import { Package, FileText, Home } from "lucide-react"
+import { Package, FileText, Home, UserCircle } from "lucide-react"
 import { NavLink, useLocation } from "react-router-dom"
 
 import {
@@ -18,6 +18,7 @@ const adminItems = [
   { title: "Dashboard", url: "/admin", icon: Home },
   { title: "Honey Products", url: "/admin/products", icon: Package },
   { title: "Blog", url: "/admin/blogs", icon: FileText },
+  { title: "User", url: "/admin/users", icon: UserCircle },
 ]
 
 export function AppSidebar() {

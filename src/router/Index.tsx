@@ -5,8 +5,9 @@ import ProtectedRoute from "./ProtectedRoute";
 import Dashboard from "@/pages/Dashboard/Dashboard";
 import BlogManagement from "@/pages/Blogs/BlogManagement";
 import ProductManagement from "@/pages/Products/ProductManagement";
-import UserManagement from "@/pages/Users/UserManagement";
+
 import IndexLoginPage from "@/pages/Index";
+import UsersPage from "@/pages/Users/UserPage";
 
 const router = createBrowserRouter([
     {
@@ -25,7 +26,7 @@ const router = createBrowserRouter([
                     { path: 'dashboard', element: <Dashboard/> },
                     { path: 'products', element: <ProductManagement/> },
                     { path: 'blogs', element: <BlogManagement/> },
-                    { path: 'users', element: <UserManagement/> },
+                    { path: 'users', element: <UsersPage/> },
                 ]
             }
         ]
